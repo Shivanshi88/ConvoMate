@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+html {
+  color-scheme: light dark;
+}
+
+/* Enable dark mode based on data-theme */
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
